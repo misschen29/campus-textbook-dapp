@@ -1,0 +1,19 @@
+# 依赖
+node_modules/
+frontend/node_modules/
+
+# Hardhat 构建产物
+artifacts/
+cache/
+deployments/
+
+# 环境变量
+.env
+
+# 前端构建输出
+frontend/dist/
+
+# 日志与系统文件
+*.log
+.DS_Store
+Thumbs.db
